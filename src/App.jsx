@@ -377,7 +377,7 @@ export default function BusinessHeroWebsite() {
               Real businesses. <span style={{ color: BRAND.teal }}>Real results.</span>
             </h2>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(480px, 1fr))", gap: 24 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 480px), 1fr))", gap: 24 }}>
             {CASE_STUDIES.map((cs, i) => (
               <div key={i} style={{ background: BRAND.darkCard, border: "1px solid rgba(139,148,158,0.1)", borderRadius: 20, padding: 40 }}>
                 <div style={{ fontSize: 13, color: BRAND.teal, fontWeight: 500, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em" }}>{cs.type}</div>
@@ -386,10 +386,10 @@ export default function BusinessHeroWebsite() {
                   "{cs.quote}"
                 </blockquote>
                 <p style={{ color: BRAND.grey, fontSize: 14, marginBottom: 28 }}>— {cs.person}, {cs.role}</p>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 16 }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(80px, 1fr))", gap: 16 }}>
                   {cs.stats.map((s, j) => (
                     <div key={j} style={{ textAlign: "center", padding: 16, background: "rgba(59,191,160,0.05)", borderRadius: 12, border: "1px solid rgba(59,191,160,0.08)" }}>
-                      <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: 22, fontWeight: 700, color: BRAND.teal, marginBottom: 4 }}>{s.value}</div>
+                      <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: 18, fontWeight: 700, color: BRAND.teal, marginBottom: 4 }}>{s.value}</div>
                       <div style={{ fontSize: 11, color: BRAND.grey, textTransform: "uppercase", letterSpacing: "0.05em" }}>{s.label}</div>
                     </div>
                   ))}
@@ -437,11 +437,11 @@ export default function BusinessHeroWebsite() {
             Book a free demo call and see how Business Hero can transform how you run your business. No commitment, no pressure — just a conversation about what's possible.
           </p>
           <form action="https://formspree.io/f/mreoddlo" method="POST" style={{ background: BRAND.darkCard, border: "1px solid rgba(59,191,160,0.15)", borderRadius: 20, padding: 40 }}>
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 16 }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 16, marginBottom: 16 }}>
               <input name="name" placeholder="Your name" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(139,148,158,0.2)", borderRadius: 10, padding: "14px 18px", color: BRAND.white, fontSize: 15, outline: "none" }} />
               <input name="business" placeholder="Business name" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(139,148,158,0.2)", borderRadius: 10, padding: "14px 18px", color: BRAND.white, fontSize: 15, outline: "none" }} />
             </div>
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 16 }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 16, marginBottom: 16 }}>
               <input name="email" placeholder="Email address" type="email" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(139,148,158,0.2)", borderRadius: 10, padding: "14px 18px", color: BRAND.white, fontSize: 15, outline: "none" }} />
               <input name="phone" placeholder="Phone number" type="tel" style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(139,148,158,0.2)", borderRadius: 10, padding: "14px 18px", color: BRAND.white, fontSize: 15, outline: "none" }} />
             </div>
